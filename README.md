@@ -15,3 +15,5 @@ Code-Analysis : this branch is for the code analysis through the jenkinfile and 
 Code-Analysis-Gate-Quality: this branch is for the checking how many bugs it contain if it contain more than 30 bugs than the build was fail..
 
 NexusImplementation: this branch is setup by creating the repository and setting up the enviroment as per the code updated
+
+The slack notification this provide the notification on the slack if anything goes wrong or if the build was successfull
